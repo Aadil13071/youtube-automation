@@ -39,3 +39,4 @@ jobs:
           YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
           TTS_VOICE: "hi-IN-MadhurNeural"
         run: python src/run_pipeline.py
+        
