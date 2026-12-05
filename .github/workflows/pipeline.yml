@@ -40,6 +40,6 @@ jobs:
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
           YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
-          TTS_VOICE: "hi-IN-MadhurNeural"
+          TTS_VOICE: "hi-IN-SwaraNeural"
         run: python src/run_pipeline.py
         
