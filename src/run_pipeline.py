@@ -367,13 +367,6 @@ def render_vertical_short(images: list[Path], audio_path: Path, srt_path: Path, 
     )
 
 
-def upload_to_drive(drive, file_path: Path, folder_id: str) -> str:
-    metadata = {"name": file_path.name, "parents": [folder_id]}
-    media = MediaFileUpload(str(file_path), mimetype="video/mp4", resumable=True)
-    created = drive.files().create(body=metadata, media_body=media, fields="webViewLink").execute()
-    return created.get("webViewLink", "")
-
-
 def upload_to_youtube(
     youtube, file_path: Path, title: str, description: str, tags: list[str], privacy: str
 ) -> str:
