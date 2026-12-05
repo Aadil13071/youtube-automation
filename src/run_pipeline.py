@@ -433,7 +433,7 @@ def main():
             images = download_openverse_images(parsed["keywords"], work_dir, total_images=4)
             render_vertical_short(images, audio_path, srt_path, output_mp4, work_dir)
 
-            drive_url = upload_to_drive(drive, output_mp4, exports_folder_id)
+                        drive_url = ""
             yt_title = (
                 parsed["title"]
                 if "#shorts" in parsed["title"].lower()
