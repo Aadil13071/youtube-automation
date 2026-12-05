@@ -401,7 +401,6 @@ def upload_to_youtube(
 def main():
     spreadsheet_id = os.environ["SPREADSHEET_ID"]
     scripts_folder_id = os.environ["DRIVE_SCRIPTS_FOLDER_ID"]
-    exports_folder_id = os.environ["DRIVE_EXPORTS_FOLDER_ID"]
     voice = os.getenv("TTS_VOICE", "hi-IN-MadhurNeural")
 
     sheets, drive, youtube = get_google_clients()
